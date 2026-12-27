@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import "./App.css";
 
 // const API_URL = "http://localhost:5000/api/matches";
-const API_URL = "https://krikbuzz-live-v1zy.onrender.com/api/matches";
+const API_URL = "https://krikbuzz-live-backend-rmfc.onrender.com/api/matches";
 
 function getMatchStatus(match) {
   const status = String(
