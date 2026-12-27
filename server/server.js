@@ -3,7 +3,8 @@ const express = require("express");
 const cors = require("cors");
 
 const app = express();
-const PORT = 5000;
+// const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json());
@@ -113,6 +114,9 @@ app.get("/api/matches", async (req, res) => {
   }
 });
 
+// app.listen(PORT, () => {
+//   console.log(`Krikbuzz Live backend running at http://localhost:${PORT}`);
+// });
 app.listen(PORT, () => {
-  console.log(`Krikbuzz Live backend running at http://localhost:${PORT}`);
+  console.log(`Krikbuzz Live backend running on port ${PORT}`);
 });
