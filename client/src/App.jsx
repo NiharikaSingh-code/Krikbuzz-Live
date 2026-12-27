@@ -2,7 +2,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/matches";
+// const API_URL = "http://localhost:5000/api/matches";
+const API_URL = "https://krikbuzz-live-v1zy.onrender.com/api/matches";
 
 function getMatchStatus(match) {
   const status = String(
@@ -220,21 +221,6 @@ function MatchSummary({ match, onClose }) {
           </p>
         )}
 
-        {/* {Array.isArray(match.commentary) && match.commentary.length > 0 && (
-          <>
-            <h3>Recent Commentary</h3>
-            {match.commentary.slice(0, 10).map((item, index) => (
-              <p className="commentary-row" key={index}>
-                {item.text || item.commentary || JSON.stringify(item)}
-              </p>
-            ))}
-          </>
-        )}
-
-        <p className="provider-note">
-          Ball-by-ball commentary and detailed scorecards are displayed only
-          when supplied by the cricket data provider.
-        </p> */}
 
         <button className="close-summary-btn" onClick={onClose}>
           Close Match Summary
